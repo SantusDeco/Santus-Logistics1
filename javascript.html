@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+</head>
+<body>
+    
+    <h1>JavaScrip mouseover on images</h1>
+
+    <div>
+        <img src="delivery.jpg" alt="van" id="image" width="150px" height="150px">
+        <img src="deliveryCars.jpg" alt="cars" id="secondImage" width="150px"  height="150px" title="deliveryCars">
+         <span><h3>
+            this is a javascript mouseover and mouseout addEventListener
+        </h3></span>
+    </div>
+
+
+<style>
+    #myDIV {
+        width: 150px;
+        height: 100px;
+        background: white;
+        position: relative;
+        font-size: 18px;
+        padding:16px;
+      }
+      @keyframes mymove {
+        from {left: 0px;}
+        to {left: 80%;}
+      }
+</style>
+    <h1>HTML DOM Events</h1>
+<h2>The animationstart, animationiteration and animationend Events</h2>
+
+<div id="" onclick="myFunction()"><img src="minivan.png" alt="van" id="myDIV">click me</div>
+
+<script>
+const div1 = document.getElementById("myDIV");
+
+function myFunction() {
+  div1.style.animation = "mymove 8s 1e4";
+}
+
+div1.addEventListener("animationstart", myStartFunction);
+div1.addEventListener("animationiteration", myRepeatFunction);
+div1.addEventListener("animationend", myEndFunction);
+
+function myStartFunction() {
+  this.innerHTML = "The animation has started";
+  this.style.backgroundColor = "none";
+}
+function myRepeatFunction() {
+  this.innerHTML = "The animation was played again";
+  this.style.backgroundColor = "none";
+}
+function myEndFunction() {
+  this.innerHTML = "The animation has completed";
+  this.style.backgroundColor = "none";
+}
+</script>
+
+
+
+    <script src="javascript.js"></script>
+</body>
+</html>

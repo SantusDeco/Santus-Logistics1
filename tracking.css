@@ -1,0 +1,117 @@
+#navbar{
+    position:fixed;
+    top:0 ;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color:brown ;
+    width: 100vw;
+}
+
+nav li{
+        list-style-type: none;
+    
+}
+
+input{
+    height:60px ;
+    position:static;
+    right: 17px;
+    border-radius:40% ;
+    border: none;
+    background-color:rgb(252, 252, 252);
+}
+.navbutton{
+    padding:10px ;
+    position: static;
+    right:10px ;
+    border-radius: 10%;
+    border: none;
+    background-color: white;
+    color:brown ;
+}
+.navbutton:hover{
+    background-color:rgb(243, 237, 237);
+    color: blue;
+}
+
+li a{
+    color: white;
+}
+a:hover{
+    font-style: italic;
+    background-color:white ;
+    color:brown ;
+}
+.track-sub{
+    margin-top:105px ;
+    width:100%;
+    background:#4E598C; 
+    height:200px ;
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+    color: white;
+    padding: 20px;
+}
+.track-sub div:hover{
+    background-color:white ;
+    color: brown;
+    border-radius:10px ;
+}
+
+.track-sub a{
+    color: white;
+}
+.track-sub a:hover{
+    background-color:white ;
+    color: brown;
+    border-radius:10px ;
+}
+.track-container{
+    display: flex;
+    margin-top: 20px;
+    background:grey ;
+    justify-content: center;
+    padding-top:20px ;
+ 
+    
+}
+.track-container-left{
+    background-color: #121a3b;
+    color: white;
+    position:static;
+    left: 40px;
+    margin-bottom:40px ;
+}
+.map{
+    border-radius:5% ;
+    display: flex;
+    padding:20px ;
+   background-color: white;
+}
+
+.end-container{
+    display: flex;
+    width: 100%;
+}
+.end-container div{
+    height:600px ;
+    width:500px ; 
+    background-color: rgb(39, 36, 36);
+    margin:px ;
+    color:white;
+    padding: 30px;
+}
+.lastIcons{
+    font-size:30px ;
+    background-color:blue ;
+    padding:10px 10px;
+    border-radius:30px ;
+}
+.lastIcons:hover{
+    background-color:brown;
+    border-radius: 50px;
+    transition:1s ;
+    
+}

@@ -1,0 +1,381 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:brown ;
+   
+    
+}
+
+nav li{
+    list-style-type: none;
+    display:flex;
+    justify-content: space-between;
+}
+li a{
+    color: white;
+    text-decoration: none;
+}
+a:hover{
+    font-style: italic;
+    background-color:white ;
+    color:brown ;
+}
+
+input{
+    height:60px ;
+    position: relative;
+    right: 17px;
+    border-radius:4% ;
+    border: none;
+    background-color:white;
+}
+.navbutton{
+    padding:10px ;
+    position: relative;
+    right:20px ;
+    border-radius: 10%;
+    border: none;
+    width:100px ;
+    background: linear-gradient( rgb(252, 185, 1), white);
+    color:brown ;
+}
+.navbutton:hover{
+    background-color:rgb(243, 237, 237);
+    color: blue;
+}
+
+.firstContainer{
+    height: 600px;
+    width:100vw;
+    background-image: url('logisticsPic2.jpg');
+    background-size:cover;
+    padding: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+body{
+    padding: 0;
+    margin: 0;
+}
+
+#navbar{
+        position:fixed;
+        top:0 ;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #4E598C ;
+        width: 100vw;
+    }
+
+
+.subject{
+display: flex;
+justify-content: center;
+align-items: center;
+font-size:50px ;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+color:#fa7a03;
+font-weight:900;
+}
+.subject-2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size:30px ;
+    margin-top: 70px;
+    color: rgb(250, 181, 8);
+}
+.button{
+  display: flex;
+  justify-content: center;
+  margin-top:70px ;
+}
+
+.button a{
+    background: none;
+}
+.butt{
+ width: 200px;
+   background-color: brown;
+   color:white;
+   padding: 20px;
+   margin:20px ;
+   border-radius: 25px;
+}
+.butt:hover{
+    background-color:gold;
+    border-radius: 25px;
+    transition:1s;
+    color: brown;
+}
+.second-container{
+    height:300px ;
+    width: 100vw;
+    background-color: rgb(233, 230, 230);
+    display: flex;
+    justify-content:center ;
+    align-items: center;
+    margin: 20px 10px;
+}
+.second-container div{
+    height: 200px;
+    width:350px ;
+    background-color:brown;
+    margin:30px ;
+    padding: 20px;
+    border:5px orange ;
+    border-style:inset;
+    border-radius:20px ;
+    box-shadow: 8px 7px;
+}    
+.second-container div:hover{
+    border: 10px solid white ;
+    border-style:outset;
+    transition:1s ;
+}
+.bi{
+    font-size:40px;
+    color:orange;
+    display: flex;
+    justify-content:center ;
+}
+.bi:hover{
+    color:orangered;
+    border-radius:30% ;
+}
+.sub{
+    font-size:50px ;
+    display: flex;
+    justify-content:center ;
+    color:white;
+    font-weight: bolder;
+}
+h4{
+    display: flex;
+    justify-content:center ;
+    font-weight: bolder;
+}
+
+.third-container{
+    display:flex ;
+    height:500px ;
+    width:100vw ;
+    background-color:white;
+}
+.third-container h1{
+    color: orange;
+    margin-bottom: 40px;
+    font-size:50px;
+    font-weight: 900;
+    text-decoration:underline;
+}
+.logistics{
+    padding:60px ;
+} 
+.third-container p{
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform:capitalize;
+    text-align: center;
+    font-style: italic;
+}
+
+.third-container h1:hover{
+    color: red;
+    transition: 1s;
+}
+.sub-projects{
+    width:100vw;
+    height:250px ;
+    background-color:rgb(241, 236, 236) ;
+    padding:40px ;
+}
+
+.sub-projects h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom:30px ;
+}
+.sub-projects h3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top:30px ;
+}
+.grid-container{
+    display: grid;
+  grid-template-columns: auto auto auto auto;
+  background-color:none;
+  padding: 5px;
+}
+
+.grid-item:hover{
+    border-style:inset;
+    cursor: pointer;
+    
+}
+
+.grid-container div{
+    height: 300px;
+    width: 335px;
+    background-color: brown;
+    margin: 2px;
+}
+
+.second-grid-container{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    background-color:none;
+    padding: 5px; 
+}
+
+
+.flexible-container{
+    display: flex;
+}
+
+.flexible-container span:hover{
+    background-color:yellowgreen;
+    border-radius: 15px;
+    transition: 1s;
+}
+.icon{
+    font-size:40px; 
+    color: rgb(19, 6, 80);
+}
+.icon:hover{
+    background-color: yellowgreen;
+    border-radius: 15px;
+    transition: 1s;
+}
+.first-colum{
+    margin:30px ;
+    border-style:outset;
+}
+.overview{
+    display:flex ;
+}
+.overview-container div:hover{
+    background-color:brown;
+    color:white;
+    transition:1s ;
+    border-radius:10px ;
+}
+
+.overview-container p{
+    font-size:18px ;
+    padding: 0;
+    margin: 0;
+}
+.overview-container{
+    padding:30px ;
+}
+
+.connect{
+    height:250px ;
+    width: 100vw;
+    background-image: url("delivery.jpg");
+    background-color:rgb(218, 216, 216);
+    display: flex;
+    padding: 45px;
+}
+.connect div{
+    height: 150px;
+    width: 300px;
+    background-color: white;
+    margin:6px ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.connect div:hover{
+    background-color: brown;
+    transition:1s;
+    border-radius:30px ;
+}
+.comments{
+    display: flex;
+    justify-content: center;
+}
+
+.comments div{
+    height:150px ;
+    width:300px ;
+    background-color: rgb(236, 236, 230);
+    margin: 75px;
+    border-radius:20% ;
+    border-style: ridge;
+   
+}
+.comments div:hover{
+    background-color:orange;
+    color: rgb(37, 58, 57);
+    transition:1s;
+}
+.comments p{
+    padding: 15px;
+}
+.newsletter{
+    width: 100vw;
+    height: 200px;
+    background:linear-gradient(brown, blue);
+    margin-top:50px ;
+    padding: 20px;
+}
+.end-container{
+    display: flex;
+    width: 100vw;
+}
+.end-container div{
+    height:600px ;
+    width:500px ; 
+    background-color: rgb(39, 36, 36);
+    margin:px ;
+    color:white;
+    padding: 30px;
+}
+.lastIcons{
+    font-size:30px ;
+    background-color:blue ;
+    padding:10px 10px;
+    border-radius:30px ;
+}
+.lastIcons:hover{
+    background-color:brown;
+    border-radius: 50px;
+    transition:1s ;
+    
+}
+
+.move-car-container{
+    width: 100vw;
+    background: linear-gradient(white, rgb(184, 178, 178));
+    position:unset;
+    transform: unset;
+    transition: 2s;
+}
+
+#myDIV {
+    width: 350px;
+    height: 250px;
+    background:transparent;
+    position: relative;
+    font-size: 18px;
+    padding:16px;
+  }
+  @keyframes mymove {
+    from {left: 0px;}
+    to {left: 70%;}
+  }

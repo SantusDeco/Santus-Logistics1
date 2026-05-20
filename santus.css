@@ -1,0 +1,46 @@
+
+.intro{
+    font-style: italic;
+    background-color: brown;
+    font-size: 50px;
+}
+.intro:hover{
+    background-color: black;
+    color: brown;
+    transition: 1s;
+}
+
+
+
+.firstContainer{
+    display: flex;
+    margin: 40px;
+    padding: 20px;
+    align-items: center;
+    background-color: beige;
+    border-style: outset;
+}
+
+.img{
+    margin: 40px;
+    border-style:groove;
+    border-width: 20px;
+    border-color: black;  
+}
+
+.img:hover{
+    border-color:brown;
+    border-style: inset;
+   
+}
+
+.writeup{
+    color: black;
+    text-align:justify;
+    font-size: 22px;
+    font-style: italic;
+}
+.writeup:hover{
+    font-size: 24px;
+    color: brown;
+}

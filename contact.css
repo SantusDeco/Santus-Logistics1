@@ -1,0 +1,36 @@
+.sub-container{
+    margin-top: 110px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20rem;
+    justify-content: space-around;
+    border-bottom:inset;
+}
+
+.left-section div{
+    margin-bottom:40px ;
+    font-size: 20px;
+}
+
+section{
+    display: flex;
+    justify-content: space-between;
+    justify-content: space-around;
+    padding: 40px;
+    background-color: rgb(164, 212, 236);
+}
+.form-control{
+    width:500px ;
+    margin-bottom:20px ;
+}
+
+.newsletter{
+    width: 100%;
+    height: 200px;
+    background-color:rgb(206, 206, 211) ;
+    padding: 20px;
+}
+
+ 
